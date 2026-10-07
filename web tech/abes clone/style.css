@@ -1,0 +1,33 @@
+nav{
+    display: flex;
+    justify-content: space-around;
+    background: black;
+    color: white;
+    height: 80px;
+    
+}
+.h{
+    height: 20px;
+    width: 20px;
+    
+}
+*{
+    margin: 0;
+    padding: 0;
+
+}
+h2{
+    margin-top: 20px;
+}
+.centre{
+    text-align: center;
+    margin-top: 100px;
+    font-size: 5rem;
+}
+.start p{
+    text-align: center;
+    font-size:1rem ;
+}
+container{
+    
+}
